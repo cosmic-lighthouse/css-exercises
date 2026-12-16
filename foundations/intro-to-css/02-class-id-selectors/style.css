@@ -1,1 +1,21 @@
 /* Add CSS Styling */
+
+.one-five {
+    background-color: rgb(211, 119, 119);
+}
+
+#big-blue {
+    color: #0000ff;
+    font-size: 32px;
+}
+
+.three.cooler {
+    background-color: rgb(211, 119, 119);
+    font-size: 30px;
+}
+
+#four-another {
+    font-weight: bold;
+    font-size: 26px;
+    background-color: #008000;
+}
